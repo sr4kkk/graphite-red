@@ -110,20 +110,26 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#7A7A7A",
+        "foreground": "#606060",
         "fontStyle": "italic"
       }
     },
     {
-      "name": "Keywords (logic only)",
+      "name": "Control keywords (logic skeleton)",
       "scope": [
-        "keyword",
         "keyword.control",
         "keyword.control.flow",
-        "keyword.control.import",
+        "keyword.control.conditional",
+        "keyword.control.loop",
         "keyword.control.return",
-        "storage.type",
-        "storage.modifier"
+        "keyword.control.throw",
+        "keyword.control.trycatch",
+        "keyword.control.exception",
+        "keyword.control.import",
+        "keyword.control.export",
+        "keyword.control.async",
+        "keyword.control.await",
+        "storage.type.class"
       ],
       "settings": {
         "foreground": "#E53935"
@@ -171,7 +177,7 @@
       }
     },
     {
-      "name": "Parameters (monochrome + italic)",
+      "name": "Parameters (subtle italic)",
       "scope": [
         "variable.parameter",
         "meta.parameter"
@@ -182,7 +188,7 @@
       }
     },
     {
-      "name": "Strings (monochrome)",
+      "name": "Strings (soft off-white / gray)",
       "scope": [
         "string",
         "constant.other.symbol",
@@ -193,10 +199,12 @@
       }
     },
     {
-      "name": "Numbers / Constants (monochrome)",
+      "name": "Numbers / Booleans / Null (soft off-white / gray)",
       "scope": [
-        "constant",
         "constant.numeric",
+        "constant.language.boolean",
+        "constant.language",
+        "constant.language.null",
         "support.constant"
       ],
       "settings": {
@@ -204,7 +212,18 @@
       }
     },
     {
-      "name": "Operators / Punctuation (monochrome)",
+      "name": "Critical operators (===, !==, =>)",
+      "scope": [
+        "keyword.operator.comparison",
+        "keyword.operator.arrow",
+        "storage.type.function.arrow"
+      ],
+      "settings": {
+        "foreground": "#E53935"
+      }
+    },
+    {
+      "name": "Other operators / punctuation (neutral)",
       "scope": [
         "keyword.operator",
         "punctuation.separator",
@@ -229,10 +248,10 @@
   ],
   "semanticTokenColors": {
     "comment": {
-      "foreground": "#7A7A7A",
+      "foreground": "#606060",
       "italic": true
     },
-    "keyword": "#E53935",
+    "keyword": "#2E2E2E",
     "class": {
       "foreground": "#2E2E2E",
       "bold": true
@@ -246,7 +265,7 @@
       "bold": true
     },
     "typeParameter": {
-      "foreground": "#3A3A3A",
+      "foreground": "#2E2E2E",
       "italic": true
     },
     "function": "#2E2E2E",
@@ -265,6 +284,18 @@
     "operator": "#5A5A5A",
     "punctuation": "#5A5A5A",
     "decorator": {
+      "foreground": "#2E2E2E",
+      "italic": true
+    },
+    "variable.readonly": {
+      "foreground": "#2E2E2E",
+      "italic": true
+    },
+    "property.static": {
+      "foreground": "#2E2E2E",
+      "italic": true
+    },
+    "method.static": {
       "foreground": "#2E2E2E",
       "italic": true
     }

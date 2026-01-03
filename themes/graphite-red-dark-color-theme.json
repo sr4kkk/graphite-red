@@ -110,20 +110,26 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#8A8A8A",
+        "foreground": "#606060",
         "fontStyle": "italic"
       }
     },
     {
-      "name": "Keywords (logic only)",
+      "name": "Control keywords (logic skeleton)",
       "scope": [
-        "keyword",
         "keyword.control",
         "keyword.control.flow",
-        "keyword.control.import",
+        "keyword.control.conditional",
+        "keyword.control.loop",
         "keyword.control.return",
-        "storage.type",
-        "storage.modifier"
+        "keyword.control.throw",
+        "keyword.control.trycatch",
+        "keyword.control.exception",
+        "keyword.control.import",
+        "keyword.control.export",
+        "keyword.control.async",
+        "keyword.control.await",
+        "storage.type.class"
       ],
       "settings": {
         "foreground": "#E53935"
@@ -171,7 +177,7 @@
       }
     },
     {
-      "name": "Parameters (monochrome + italic)",
+      "name": "Parameters (subtle italic)",
       "scope": [
         "variable.parameter",
         "meta.parameter"
@@ -182,29 +188,42 @@
       }
     },
     {
-      "name": "Strings (monochrome)",
+      "name": "Strings (soft off-white / gray)",
       "scope": [
         "string",
         "constant.other.symbol",
         "constant.other.key"
       ],
       "settings": {
-        "foreground": "#CFCFCF"
+        "foreground": "#E0E0E0"
       }
     },
     {
-      "name": "Numbers / Constants (monochrome)",
+      "name": "Numbers / Booleans / Null (soft off-white / gray)",
       "scope": [
-        "constant",
         "constant.numeric",
+        "constant.language.boolean",
+        "constant.language",
+        "constant.language.null",
         "support.constant"
       ],
       "settings": {
-        "foreground": "#CFCFCF"
+        "foreground": "#E0E0E0"
       }
     },
     {
-      "name": "Operators / Punctuation (monochrome)",
+      "name": "Critical operators (===, !==, =>)",
+      "scope": [
+        "keyword.operator.comparison",
+        "keyword.operator.arrow",
+        "storage.type.function.arrow"
+      ],
+      "settings": {
+        "foreground": "#E53935"
+      }
+    },
+    {
+      "name": "Other operators / punctuation (neutral)",
       "scope": [
         "keyword.operator",
         "punctuation.separator",
@@ -229,10 +248,10 @@
   ],
   "semanticTokenColors": {
     "comment": {
-      "foreground": "#8A8A8A",
+      "foreground": "#606060",
       "italic": true
     },
-    "keyword": "#E53935",
+    "keyword": "#D4D4D4",
     "class": {
       "foreground": "#DADADA",
       "bold": true
@@ -257,15 +276,27 @@
     },
     "variable": "#D4D4D4",
     "property": "#D4D4D4",
-    "string": "#CFCFCF",
-    "number": "#CFCFCF",
+    "string": "#E0E0E0",
+    "number": "#E0E0E0",
     "namespace": "#DADADA",
     "enum": "#DADADA",
-    "enumMember": "#CFCFCF",
+    "enumMember": "#E0E0E0",
     "operator": "#BDBDBD",
     "punctuation": "#BDBDBD",
     "decorator": {
       "foreground": "#D4D4D4",
+      "italic": true
+    },
+    "variable.readonly": {
+      "foreground": "#D4D4D4",
+      "italic": true
+    },
+    "property.static": {
+      "foreground": "#D4D4D4",
+      "italic": true
+    },
+    "method.static": {
+      "foreground": "#E0E0E0",
       "italic": true
     }
   }
