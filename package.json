@@ -1,0 +1,30 @@
+{
+  "name": "graphite-red",
+  "displayName": "Graphite Red",
+  "description": "Low-contrast user interface with red accents (Dark + Light)",
+  "version": "0.0.1",
+  "publisher": "sr4kkk",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Themes"],
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sr4kkk/graphite-red"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Graphite Red",
+        "uiTheme": "vs-dark",
+        "path": "./themes/graphite-red-dark-color-theme.json"
+      },
+      {
+        "label": "Graphite Red Light",
+        "uiTheme": "vs",
+        "path": "./themes/graphite-red-light-color-theme.json"
+      }
+    ]
+  }
+}
